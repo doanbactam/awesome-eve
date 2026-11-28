@@ -121,6 +121,7 @@ Agents and projects built with eve. Open a PR to add yours.
 - [evex](https://evex.sh) — The open registry for eve agents. Install any community agent with `npx shadcn@latest add @evex/{slug}`, preview every file before it lands, and publish your own by pull request.
 - [Steve](https://github.com/vercel-labs/steve) — Official self-hosted eve reference: Postgres workflows, Docker sandbox, Next.js chat.
 - [Ask HackerNews](https://github.com/upstash/eve-example) — eve + Upstash Redis Search agent over ~44M Hacker News items.
+- [Vatson Office](https://github.com/clausis-ai/agent-office) — eve extension (`@vatsonai/eve-office`) that creates, edits and reads Excel, PowerPoint and Word files: live formulas, native charts, real heading styles.
 - _Your project here — open a pull request!_
 
 ## Contributing
